@@ -1,0 +1,27 @@
+{
+  "icon": "img/icon.png",
+  "name": "View Switcher",
+  "description": "Switch between views with the press of a button.",
+  "assets": ["img"],
+  "version": "1.0.0",
+  "widgets": [
+    {
+      "category": "control",
+      "id": "view-switcher",
+      "icon": "img/icon.png",
+      "name": "View Switch",
+      "description": "Switch to a configured view when the widget is pressed.",
+      "platform": "all",
+      "minWidth": 100,
+      "minHeight": 100,
+      "config": {
+        "view": {
+          "label": "View",
+          "subLabel": "The view number to activate when pressed.",
+          "type": "number",
+          "defaultValue": 1
+        }
+      }
+    }
+  ]
+}
